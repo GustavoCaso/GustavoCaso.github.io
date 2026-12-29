@@ -1,7 +1,7 @@
 +++
 title = 'Rails Postgresql Error ORDER clause'
 date = 2014-04-14
-tags = ["rails ", "postgresql"]
+tags = ["rails", "postgresql"]
 +++
 
 While working on a rails project recently, I stepped on an error that said: `PG::Error`: ERROR:  column "number" must appear in the GROUP BY clause or be used in an aggregate function`,
