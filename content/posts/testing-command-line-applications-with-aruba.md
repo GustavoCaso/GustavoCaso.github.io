@@ -1,5 +1,5 @@
 +++
-title = 'Testing Comamnd-Line Applications with Aruba'
+title = 'Testing Command-Line Applications with Aruba'
 date = 2016-01-17
 tags = ["ruby", "cli", "test"]
 +++
