@@ -12,16 +12,10 @@ showTableOfContents = false
 
 A selection of open-source tools and side projects I have worked on:
 
-{{< github repo="GustavoCaso/docker-dash" >}}
+{{< project-card repo="GustavoCaso/docker-dash" >}}
 
-<br>
+{{< project-card repo="GustavoCaso/meeseeks" logo="meeseeks.png" >}}
 
-{{< github repo="GustavoCaso/meeseeks" >}}
+{{< project-card repo="GustavoCaso/n2o" logo="n2o.png" >}}
 
-<br>
-
-{{< github repo="GustavoCaso/n2o" >}}
-
-<br>
-
-{{< github repo="GustavoCaso/gh-repocheck" >}}
+{{< project-card repo="GustavoCaso/gh-repocheck" >}}
